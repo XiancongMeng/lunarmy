@@ -208,7 +208,8 @@ benchmark_settings = {
 
 
 LLM_BASE_MAPPING = {
-    "gpt35-0125": ["gpt-3.5-turbo-0125", "API_BASE_URL", "API_KEY"],
+    "QWEN3": ["Qwen/Qwen3-Coder-30B-A3B-Instruct", "https://api.siliconflow.cn/v1", "sk-asuoigwfjoacuhwehjkbanwbuoutwkdlrxkegqwfnohtglzl"],
+    "gpt35-0125": ["Qwen/Qwen3-Coder-30B-A3B-Instruct", "https://api.siliconflow.cn/v1", "sk-asuoigwfjoacuhwehjkbanwbuoutwkdlrxkegqwfnohtglzl"],  # 新增别名
 }
 
 
